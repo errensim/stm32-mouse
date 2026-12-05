@@ -1,0 +1,22 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# STM32CubeIDE / Eclipse local metadata
+.settings/
+.metadata/
+.mxproject
+*.launch
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
