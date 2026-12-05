@@ -1,6 +1,6 @@
 # STM32F411 PMW3360 USB HID Mouse
 
-Custom wired mouse firmware built on an STM32F411CEU6 (BlackPill) using a PixArt PMW3360 optical sensor over SPI, a 24-detent TTC rotary encoder, and native 1000 Hz USB Full-Speed HID.
+Custom wired mouse firmware built on an STM32F411CEU6 (BlackPill) using a PixArt PMW3360 optical sensor over SPI at 800CPI, a 24-detent TTC rotary encoder, and native 1000 Hz USB Full-Speed HID.
 
 ## Demo Video
 https://github.com/user-attachments/assets/c36f6d6b-da85-4288-85a6-7a80a26e8948
